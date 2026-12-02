@@ -36,9 +36,12 @@ More info [*here*](https://www.adobe.com/go/substance-3d-sampler-6.1-low-specs-m
 
 ## Added
 
+* &lbrack;3D View&rbrack; Update built-in meshes with subdivided versions
 * &lbrack;Application&rbrack; New way to report minimal hardware requirements warnings
 * &lbrack;Captis&rbrack; Add an option to choose between 4 and 8 polarization angles
+* &lbrack;Captis&rbrack; Detect disconnected Captis devices
 * &lbrack;Captis&rbrack; New Captis quick action
+* &lbrack;Content&rbrack; Update the Embroidery starter asset and mesh assets
 * &lbrack;Export&rbrack; Properly report export failures to user
 * &lbrack;Export&rbrack; Update Unreal Engine 4 export preset (renamed to Unreal Engine 5)
 * &lbrack;Performance&rbrack; Asset creation from file is now asynchronous
@@ -54,19 +57,27 @@ More info [*here*](https://www.adobe.com/go/substance-3d-sampler-6.1-low-specs-m
 ## Fixed
 
 * &lbrack;3D View&rbrack; Fix immediate UV offset and rotation, remove normal scale for OpenPBR
+* &lbrack;3D View&rbrack; Fix Hydra viewport rendering on Linux
 * &lbrack;3D View&rbrack; Prevent a crash by ensuring no stage edit happens while the viewport is deleted
 * &lbrack;3D View&rbrack; Properly remove displacement (height) info when changing the displayed asset
 * &lbrack;3D View&rbrack; Properly update document when deleting mesh
+* &lbrack;Analytics&rbrack; Prevent crashes when the Analytics SDK fails to initialize
 * &lbrack;Application&rbrack; Ensure surface stays alive when computing dynamic filter debug info
 * &lbrack;Application&rbrack; Fix crash at exit in Scene
 * &lbrack;Application&rbrack; Fix potential crash when deleting an asset while the asset database service is shutting down
-* &lbrack;Application&rbrack; Make cache debug info thread safe to prevent a crash
+* &lbrack;Application&rbrack; Fix Eclair shutdown resource and producer lifetimes
+* &lbrack;Application&rbrack; Harden Qt and application shutdown paths
+* &lbrack;Application&rbrack; Improve below-minimum-spec detection with RAM and VRAM safety margins
+* &lbrack;Application&rbrack; Keep the batch renderer alive while pending cache requests complete
+* &lbrack;Application&rbrack; Prevent crashes caused by concurrent Substance framework access
 * &lbrack;Application&rbrack; Prevent a crash by testing node is not null before accessing it
 * &lbrack;Application&rbrack; Prevent a crash caused by accessing the first element of an empty vector
 * &lbrack;Application&rbrack; Prevent a crash in invalidateVisibleIfs
 * &lbrack;Application&rbrack; Prevent a crash when creating assets while the database service is shut down
 * &lbrack;Application&rbrack; Prevent race condition at exit
+* &lbrack;Application&rbrack; Make cache debug info thread safe to prevent a crash
 * &lbrack;Assets&rbrack; Ensure resources are properly secured behind the right lock
+* &lbrack;Assets&rbrack; Update tree collection models on the main thread
 * &lbrack;Captis&rbrack; Bug with intensity value in manual mode
 * &lbrack;Captis&rbrack; Prevent the user from selecting a zone larger than the backend allows
 * &lbrack;Channel Settings&rbrack; Double occurrence of SpecularColor in ASM
@@ -92,9 +103,14 @@ More info [*here*](https://www.adobe.com/go/substance-3d-sampler-6.1-low-specs-m
 * &lbrack;Layers&rbrack; Crash when flattening a Clone Stamp over something
 * &lbrack;Layers&rbrack; Inserting a generator directly on the stack now properly sets tweaks and node name
 * &lbrack;Layers&rbrack; Inserting a generator with Fill properly displays the texture in the picker
+* &lbrack;Layers&rbrack; Prevent a crash when changing a fill's target while drawing
+* &lbrack;Layers&rbrack; Refresh the properties panel when switching materials within a project
 * &lbrack;Localization&rbrack; Fix Chinese charset compliance to GB18030
+* &lbrack;Physical Size&rbrack; Disable physical scale when physical size is disabled
+* &lbrack;Physical Size&rbrack; Keep physical size and input size editable while filling
 * &lbrack;Project&rbrack; Crash when saving after painting on a Clone Stamp
 * &lbrack;Project&rbrack; Ensure session and project names are actually saved
+* &lbrack;Project&rbrack; Keep the project marked modified when edits occur during a save
 * &lbrack;Project&rbrack; Prevent a crash when saving a tree
 * &lbrack;Project&rbrack; Restoring a corrupted project from database is back
 * &lbrack;Quick Actions&rbrack; Display the image selection popup when there is no image in the stack
@@ -105,10 +121,13 @@ More info [*here*](https://www.adobe.com/go/substance-3d-sampler-6.1-low-specs-m
 * &lbrack;Rendering&rbrack; Fix combineNormalAndHeight for ASM materials
 * &lbrack;Rendering&rbrack; Fix usages of displayable textures with Vulkan
 * &lbrack;Rendering&rbrack; Mark tree dirty when unique usage output changed
+* &lbrack;Rendering&rbrack; Preserve material values and render settings when switching meshes
 * &lbrack;Rendering&rbrack; Use the correct reference structure to compute the tree nodes to be computed
+* &lbrack;Scripting&rbrack; Apply the texture tiling parameter in render_scene
 * &lbrack;Scripting&rbrack; Do not stall if something goes wrong during an export
 * &lbrack;Scripting&rbrack; Ensure import_images() returns the imported layer
 * &lbrack;Scripting&rbrack; Setting an image tweak to an image asset reference fails
+* &lbrack;Scripting&rbrack; Show Python script errors in the Logs panel
 * &lbrack;Scripting&rbrack; get_filters() does not return dynamic filters
 * &lbrack;Thumbnail&rbrack; Fix potential crashes when generating thumbnail
 * &lbrack;Thumbnail&rbrack; Recreate the thumbnail generator when layout changes
@@ -119,7 +138,9 @@ More info [*here*](https://www.adobe.com/go/substance-3d-sampler-6.1-low-specs-m
 * &lbrack;UI&rbrack; Fix export popup margins
 * &lbrack;UI&rbrack; Fix section title size
 * &lbrack;UI&rbrack; Fix typo in a string
+* &lbrack;UI&rbrack; Fix moving panels to left-hand secondary screens
 * &lbrack;UI&rbrack; Linux file dialog now uses GTK plugin
+* &lbrack;UI&rbrack; Prevent clicks from passing through the quick accessor
 * &lbrack;UI&rbrack; Prevent crash when displaying an emoji
 * &lbrack;UI&rbrack; Rename .ssa files as 'Adobe Substance 3D Sampler archive' (without version or Beta)
 * &lbrack;UI&rbrack; Restore flickable deceleration when using mouse
