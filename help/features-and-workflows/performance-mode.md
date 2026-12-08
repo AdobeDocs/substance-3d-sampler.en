@@ -1,7 +1,6 @@
 ---
 description: Learn how to use Performance mode in Substance 3D Sampler to improve performance, or even run Sampler on machines below the minimum system requirements.
 title: Performance mode
-hold: true
 ---
 
 # Performance mode

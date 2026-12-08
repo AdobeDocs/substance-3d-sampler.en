@@ -2,7 +2,7 @@
 helpx_url: "https://helpx.adobe.com/substance-3d-sampler/technical-support.html"
 description: Access technical support resources for Substance 3D Sampler to find answers to common questions and troubleshooting guides.
 title: Technical Support
-hold: true
+hold: false
 ---
 
 # Technical Support
