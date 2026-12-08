@@ -174,7 +174,6 @@ user-guide-description: Substance 3D Sampler
   + [OpenPBR](/help/features-and-workflows/openpbr.md)
   + [Base material](/help/features-and-workflows/base-material.md)
   + {hide-from-toc}[Generative Workflows](/help/features-and-workflows/generative-workflows.md)
-  + [Performance mode](/help/features-and-workflows/performance-mode.md)
   + Advanced materials{#advanced-materials}
     + [Create advanced materials](../features-and-workflows/create-advanced-materials/advanced-materials.md)
     + [Fuzz](../features-and-workflows/create-advanced-materials/fuzz.md)
@@ -199,34 +198,25 @@ user-guide-description: Substance 3D Sampler
   + {hide-from-toc}[Report a bug](/help/getting-started/report-a-bug.md)
   + [Exporting the log file](/help/technical-support/exporting-the-log-file.md)
   + Configuration{#configuration}
-    + [Configuration overview](/help/technical-support/configuration/configuration.md)
     + [Retrieving the installation path](/help/technical-support/configuration/retrieving-the-installation-path.md)
     + [Update Checker](/help/technical-support/configuration/update-checker.md)
     + [NVIDIA Driver Settings](/help/technical-support/configuration/nvidia-driver-settings.md)
     + [3D Capture set-up on Linux](/help/technical-support/configuration/3d-capture-set-up-on-linux.md)
-  + Technical Issues{#technical-issues}
-    + [Technical Issues overview](/help/technical-support/technical-issues/technical-issues.md)
   + Data or project issues{#data-or-project-issues}
-    + [Data or project issues overview](/help/technical-support/technical-issues/data-or-project-issues/data-or-project-issues.md)
     + [Import Substance Alchemist projects in Substance 3D Sampler](/help/technical-support/technical-issues/data-or-project-issues/import-substance-alchemist-projects-in-substance-3d-sampler.md)
   + Filter issues{#filter-issues}
-    + [Filter issues overview](/help/technical-support/technical-issues/filter-issues/filter-issues.md)
     + [Image to Material and Delighter are missing](/help/technical-support/technical-issues/filter-issues/image-to-material-and-delighter-are-missing.md)
     + [Image to Material visual artefacts](/help/technical-support/technical-issues/filter-issues/image-to-material-visual-artefacts.md)
   + Interface issues{#interface-issues}
-    + [Interface issues overview](/help/technical-support/technical-issues/interface-issues/interface-issues.md)
     + [Fonts are not displayed correctly](/help/technical-support/technical-issues/interface-issues/fonts-are-not-displayed-correctly.md)
     + [Main interface is transparent](/help/technical-support/technical-issues/interface-issues/main-interface-is-transparent.md)
   + Performance issues{#performance-issues}
-    + [Performance issues overview](/help/technical-support/technical-issues/performance-issues/performance-issues.md)
     + [Color picker takes long time to open the first time](/help/technical-support/technical-issues/performance-issues/color-picker-takes-long-time-to-open-the-first-time.md)
     + [Interface lags when interacting with the layer stack or other elements](/help/technical-support/technical-issues/performance-issues/interface-lags-when-interacting-with-the-layer-stack-or-other-elements.md)
   + Stability issues{#stability-issues}
-    + [Stability issues overview](/help/technical-support/technical-issues/stability-issues/stability-issues.md)
     + [Crash when exporting a material](/help/technical-support/technical-issues/stability-issues/crash-when-exporting-a-material.md)
     + [Crash when using the Image to Material or Delighter](/help/technical-support/technical-issues/stability-issues/crash-when-using-the-image-to-material-or-delighter.md)
   + Startup issues{#startup-issues}
-    + [Startup issues overview](/help/technical-support/technical-issues/startup-issues/startup-issues.md)
     + [Application doesn't start on Linux](/help/technical-support/technical-issues/startup-issues/application-doesn-t-start-on-linux.md)
     + [Crash at start up - Old OBS version](/help/technical-support/technical-issues/startup-issues/crash-at-start-up-old-obs-version.md)
 + Release Notes{#release-notes}

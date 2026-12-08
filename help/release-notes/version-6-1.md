@@ -32,7 +32,7 @@ More info [*here*](https://www.adobe.com/go/substance-3d-sampler-6.1-low-specs-m
 
 ## V6.1 Release Notes
 
-*(Released: November 19th, 2026)*
+*(Released: December 08, 2026)*
 
 ## Added
 
