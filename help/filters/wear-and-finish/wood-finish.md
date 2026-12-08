@@ -1,7 +1,7 @@
 ---
 description: Use the Wood Finish filter in Substance 3D Sampler to apply various wood surface finishes and textures to your materials.
 title: Wood Finish
-hold: true
+hold: false
 ---
 
 # Wood Finish

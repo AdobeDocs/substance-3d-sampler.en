@@ -53,7 +53,7 @@ user-guide-description: Substance 3D Sampler
     + [Physical Size Panel](/help/interface/panels/physical-size-panel.md)
     + [Exposed Parameters Panel](/help/interface/panels/exposed-parameters-panel.md)
     + [Material presets](/help/interface/panels/material-presets.md)
-    + [Shader Settings panel](/help/interface/panels/shader-settings-panel.md)
+    + {hide-from-toc}[Shader Settings panel](/help/interface/panels/shader-settings-panel.md)
   + Tools and Widgets{#tools-and-widgets}
     + [Tools and Widgets overview](/help/interface/tools-and-widgets/tools-and-widgets.md)
     + [Sliders](/help/interface/tools-and-widgets/sliders.md)
@@ -150,7 +150,7 @@ user-guide-description: Substance 3D Sampler
     + [Dust](/help/filters/wear-and-finish/dust.md)
     + [Erode](/help/filters/wear-and-finish/erode.md)
     + [Metal Finish](/help/filters/wear-and-finish/metal-finish.md)
-    + {hide-from-toc}[Wood Finish](/help/filters/wear-and-finish/wood-finish.md)
+    + [Wood Finish](/help/filters/wear-and-finish/wood-finish.md)
     + [Moss](/help/filters/wear-and-finish/moss.md)
     + [Oxidate](/help/filters/wear-and-finish/oxidate.md)
     + [Paint](/help/filters/wear-and-finish/paint.md)
@@ -172,8 +172,8 @@ user-guide-description: Substance 3D Sampler
   + [Use As Bitmap](/help/features-and-workflows/use-as-bitmap.md)
   + [Adobe Standard Material](/help/features-and-workflows/adobe-standard-material.md)
   + [OpenPBR](/help/features-and-workflows/openpbr.md)
-  + [Use As Bitmap](/help/features-and-workflows/base-material.md)
-  + [Generative Workflows](/help/features-and-workflows/generative-workflows.md)
+  + [Base material](/help/features-and-workflows/base-material.md)
+  + {hide-from-toc}[Generative Workflows](/help/features-and-workflows/generative-workflows.md)
   + [Performance mode](/help/features-and-workflows/performance-mode.md)
   + Advanced materials{#advanced-materials}
     + [Create advanced materials](../features-and-workflows/create-advanced-materials/advanced-materials.md)
@@ -194,8 +194,8 @@ user-guide-description: Substance 3D Sampler
   + [Tajima Exporter plugin](/help/pipeline-and-integrations/tajima-exporter-plugin.md)
 + Technical Support{#technical-support}
   + [Technical Support overview](/help/technical-support/technical-support.md)
-  + {hide-from-toc}[Performance mode](/help/technical-support/performance-mode.md)
-  + {hide-from-toc}[Low specification mode](/help/technical-support/low-spec-mode.md)
+  + [Performance mode](/help/technical-support/performance-mode.md)
+  + [Low specification mode](/help/technical-support/low-spec-mode.md)
   + {hide-from-toc}[Report a bug](/help/getting-started/report-a-bug.md)
   + [Exporting the log file](/help/technical-support/exporting-the-log-file.md)
   + Configuration{#configuration}
@@ -233,7 +233,7 @@ user-guide-description: Substance 3D Sampler
   + [Release Notes overview](/help/release-notes/release-notes.md)
   + [All Changes](/help/release-notes/all-changes.md)
   + [Beta](/help/release-notes/beta-version.md)
-  + {hide-from-toc}[Version 6.1](/help/release-notes/version-6-1.md)
+  + [Version 6.1](/help/release-notes/version-6-1.md)
   + [Version 6.0](/help/release-notes/version-6-0.md)
   + [Version 5.1](/help/release-notes/version-5-1-substance-3d-sampler.md)
   + [Version 5.0](/help/release-notes/version-5-0-substance-3d-sampler.md)

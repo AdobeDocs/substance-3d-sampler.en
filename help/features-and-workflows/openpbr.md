@@ -4,7 +4,7 @@ description: Learn how to use OpenPBR in Substance 3D Sampler to create material
 title: OpenPBR in Substance 3D Sampler
 user-guide-description: ''
 user-guide-title: ''
-hold: true
+hold: false
 ---
 
 # OpenPBR in Substance 3D Sampler
