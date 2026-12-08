@@ -174,7 +174,6 @@ user-guide-description: Substance 3D Sampler
   + [OpenPBR](/help/features-and-workflows/openpbr.md)
   + [Base material](/help/features-and-workflows/base-material.md)
   + {hide-from-toc}[Generative Workflows](/help/features-and-workflows/generative-workflows.md)
-  + [Performance mode](/help/features-and-workflows/performance-mode.md)
   + Advanced materials{#advanced-materials}
     + [Create advanced materials](../features-and-workflows/create-advanced-materials/advanced-materials.md)
     + [Fuzz](../features-and-workflows/create-advanced-materials/fuzz.md)
