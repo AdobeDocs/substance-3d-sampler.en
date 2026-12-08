@@ -10,6 +10,7 @@ helpx_tags: ""
 title: Shader Settings panel
 user-guide-description: ""
 user-guide-title: ""
+hold: true
 ---
 
 # Shader Settings panel

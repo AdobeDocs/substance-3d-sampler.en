@@ -53,7 +53,7 @@ user-guide-description: Substance 3D Sampler
     + [Physical Size Panel](/help/interface/panels/physical-size-panel.md)
     + [Exposed Parameters Panel](/help/interface/panels/exposed-parameters-panel.md)
     + [Material presets](/help/interface/panels/material-presets.md)
-    + [Shader Settings panel](/help/interface/panels/shader-settings-panel.md)
+    + {hide-from-toc}[Shader Settings panel](/help/interface/panels/shader-settings-panel.md)
   + Tools and Widgets{#tools-and-widgets}
     + [Tools and Widgets overview](/help/interface/tools-and-widgets/tools-and-widgets.md)
     + [Sliders](/help/interface/tools-and-widgets/sliders.md)
@@ -172,8 +172,8 @@ user-guide-description: Substance 3D Sampler
   + [Use As Bitmap](/help/features-and-workflows/use-as-bitmap.md)
   + [Adobe Standard Material](/help/features-and-workflows/adobe-standard-material.md)
   + [OpenPBR](/help/features-and-workflows/openpbr.md)
-  + [Use As Bitmap](/help/features-and-workflows/base-material.md)
-  + [Generative Workflows](/help/features-and-workflows/generative-workflows.md)
+  + [Base material](/help/features-and-workflows/base-material.md)
+  + {hide-from-toc}[Generative Workflows](/help/features-and-workflows/generative-workflows.md)
   + [Performance mode](/help/features-and-workflows/performance-mode.md)
   + Advanced materials{#advanced-materials}
     + [Create advanced materials](../features-and-workflows/create-advanced-materials/advanced-materials.md)
